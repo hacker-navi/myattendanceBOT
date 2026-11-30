@@ -1,60 +1,10 @@
 {
-  "last_percent": "83.69",
-  "last_checked_at": "2026-11-27 03:27:30",
+  "last_percent": "100",
+  "last_checked_at": "2026-11-30 12:53:44",
   "subjects": {
-    "Deep Learning": {
-      "held": 68,
-      "present": 56,
-      "percent": "82.4"
-    },
-    "Human Resources & Project Management": {
-      "held": 42,
-      "present": 37,
-      "percent": "88.1"
-    },
-    "Devops": {
-      "held": 71,
-      "present": 51,
-      "percent": "71.8"
-    },
-    "Generative AI": {
-      "held": 74,
-      "present": 61,
-      "percent": "82.4"
-    },
-    "Utilization of Electrical Energy": {
-      "held": 58,
-      "present": 47,
-      "percent": "81.0"
-    },
-    "Prompt Engineering": {
-      "held": 59,
-      "present": 54,
-      "percent": "91.5"
-    },
-    "Constitution of India": {
-      "held": 33,
-      "present": 27,
-      "percent": "81.8"
-    },
-    "Evaluation of Industry Internship /Mini Project": {
-      "held": 24,
-      "present": 20,
-      "percent": "83.3"
-    },
     "Technical Training": {
-      "held": 49,
-      "present": 43,
-      "percent": "87.8"
-    },
-    "SELF LEARNING": {
-      "held": 17,
-      "present": 14,
-      "percent": "82.4"
-    },
-    "ASSOCIATION": {
-      "held": 26,
-      "present": 26,
+      "held": 3,
+      "present": 3,
       "percent": "100.0"
     }
   }
