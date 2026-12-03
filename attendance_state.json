@@ -1,10 +1,10 @@
 {
-  "last_percent": "20",
-  "last_checked_at": "2026-12-02 01:04:32",
+  "last_percent": "28.57",
+  "last_checked_at": "2026-12-03 01:33:02",
   "subjects": {
     "Technical Training": {
-      "held": 3,
-      "present": 3,
+      "held": 6,
+      "present": 6,
       "percent": "100.0"
     }
   }
