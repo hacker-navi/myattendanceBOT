@@ -1,11 +1,11 @@
 {
-  "last_percent": "62.5",
-  "last_checked_at": "2026-12-10 17:40:33",
+  "last_percent": "66.67",
+  "last_checked_at": "2026-12-11 08:50:53",
   "subjects": {
     "Internship & Project Work": {
-      "held": 36,
-      "present": 18,
-      "percent": "50.0"
+      "held": 42,
+      "present": 24,
+      "percent": "57.1"
     },
     "Technical Training": {
       "held": 12,
